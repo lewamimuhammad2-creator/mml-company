@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page Title</title>
+    <style>
+        body {
+            margin:0;
+            background:#111;
+        }
+        .page {
+            display:none;
+        }
+        .active {
+            display:block;
+        }
+
+        .top-image {
+            width: 100%;
+            height: 440px;
+        }
+
+        #image {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            padding: 20px;
+            justify-items: center;
+            align-items: center;
+            background: #000;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: inset 20px 0px 5px skyblue;
+            transition:0.7s;
+        }
+        #image:hover {
+            transition:0.4s;
+            transform:translateX(10px);
+            box-shadow:inset 20px 0px 0px lightpink;
+        }
+
+        #image img {
+            width: 300px; 
+            
+        }
+
+        li {
+            display: flex;
+            width:100%;
+            background: #111;
+            justify-content:space-between;
+        }
+
+        li a {
+            font-size: 60px;
+            text-decoration: none;
+            color: white;
+        }
+
+        h1 {
+            font-size: 80px;
+            text-align: center;
+            text-shadow: 2px 3px 4px white;
+        }
+        p {
+            font-size:40px;
+            color:gray;
+            text-shadow:1px 1px 1px lightblue
+        }
+        .contact-info {
+            
+            font-size:40px;
+            color:gray;
+            text-shadow:1px 1px 1px lightblue
+        }
+    </style>
+</head>
+<body>
+  <nav>
+            <li>
+                <ul><a href="#" onclick="showPage('home')">home</a></ul>
+                <ul><a href="#" onclick="showPage('about')">about</a></ul>
+                <ul><a href="#" onclick="showPage('contact')">contact</a></ul>
+                <ul><a href="#" onclick="showPage('service')">service</a></ul>
+            </li>
+        </nav>
+    <div id="home" class="page active">
+      
+                <img src="https://i.postimg.cc/K8FqrJyP/file-00000000af8871f7b3cb8e874c3d6002-(1).png" class="top-image">
+        <h1>Beautiful watches:</h1>
+        <div id="image">
+            <img src="https://i.postimg.cc/XYCnhJMB/Screenshot-20251224-125944-Chrome.jpg">
+            <img src="https://i.postimg.cc/rpgyGHXn/Screenshot-20251224-130405-Chrome.jpg">
+            <img src="https://i.postimg.cc/qRkh4n0Y/Screenshot-20251224-130417-Chrome.jpg">
+            <img src="https://i.postimg.cc/QtkQqhNb/Screenshot-20251224-125917-Chrome.jpg">
+        </div>
+         <div id="image">
+            <img src="https://i.postimg.cc/K8R1YFdC/Screenshot-20251224-125953-Chrome.jpg">
+            <img src="https://i.postimg.cc/BvnPG4MS/IMG-20251130-WA0083.jpg">
+            <img src="https://i.postimg.cc/XYCnhJMB/Screenshot-20251224-125944-Chrome.jpg">
+    
+        </div>
+        <h1>beautiful shoes:</h1>
+         <div id="image">
+            <img src="https://i.postimg.cc/rwv99hTJ/Screenshot-20251224-140041-Chrome.jpg">
+            <img src="https://i.postimg.cc/6q9cvyK4/Screenshot-20251224-140105-Chrome.jpg">
+            <img src="https://i.postimg.cc/zvjdtT7T/Screenshot-20251224-140123-Chrome.jpg">
+            <img src="https://i.postimg.cc/Nj0nnCWQ/Screenshot-20251224-140129-Chrome.jpg">
+            <img src="https://i.postimg.cc/J0Nw1yQf/Screenshot-20251224-140153-Chrome.jpg">
+    
+        </div>
+      
+        <footer style="text-align:center;font-size:40px;color:lightgray">&copy: MMS COMPANY | All rights reserved</footer><br>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    
+    </div>
+    
+    
+    <div id="about" class="page">
+         <h1>About Us</h1>
+        <p style="text-align:center; margin:20px;font-size:36px;">
+        MMS COMPANY specializes high quality watches and shoes. 
+        Our mission is to provide customers with elegant fabrics suitable for any occasion. 
+        We pride ourselves on attention to detail and superior customer service.
+        </p>
+    </div>
+      
+    <div id="contact" class="page"> <h1>Contact Us</h1>
+        <div class="contact-info">
+            Phone 1: 08168871425<br>
+            Phone 2: 07078254434<br>
+            Email:lewamimuhammad2@gmail.com<br>
+            Address: borno state, Nigeria
+        </div></div>
+      
+    <div id="service" class="page">
+        <h1>Our Services</h1>
+            <p>• Custom shoes and watches</p>
+            <p>• Premium textile sales</p>
+            <p>• Home delivery</p>
+            <p>• Bulk orders for events</p>
+         
+    </div>
+    
+    <script>
+    function showPage(pageId) {
+     let pages=document.querySelectorAll(".page") ;
+     pages.forEach(p=>p.classList.remove("active")) ;
+     document.getElementById(pageId).classList.add("active");
+    }
+    alert("wellcome to MMS COMPANY")
+    </script>
+</body>
+              </html>
